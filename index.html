@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Website Bayu</title>
+    <title>Website Daffa</title>
 
     <style>
         body {
@@ -13,43 +13,14 @@
             background: #f4f4f4;
         }
 
-        /* Navbar */
         .navbar {
             background: #222;
-            color: white;
+            color: rgb(255, 255, 255);
             padding: 15px;
             text-align: center;
             font-size: 20px;
         }
 
-        /* Running text modern */
-        .running-text {
-            width: 100%;
-            overflow: hidden;
-            background: yellow;
-        }
-
-        .running-text p {
-            display: inline-block;
-            white-space: nowrap;
-            padding-left: 100%;
-            animation: jalan 10s linear infinite;
-            margin: 0;
-            padding: 10px;
-            font-weight: bold;
-        }
-
-        @keyframes jalan {
-            from {
-                transform: translateX(250%);
-            }
-
-            to {
-                transform: translateX(-100%);
-            }
-        }
-
-        /* Konten */
         h1 {
             text-align: center;
             margin-top: 20px;
@@ -75,6 +46,24 @@
             transform: scale(1.05);
         }
 
+        .card {
+            width: 180px;
+            height: 260px;
+            /* samakan tinggi card */
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .card img {
+            width: 140px;
+            height: 180px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+
+
         img {
             width: 150px;
             border-radius: 10px;
@@ -90,49 +79,62 @@
 <body>
 
     <div class="navbar">
-        📷 Website Kamera Smartphone
+        Top 4 Pilar Character Lookism
     </div>
 
-    <div class="running-text">
-        <p>🔥 Selamat datang! Pilih brand kamera favorit kamu!</p>
-    </div>
-
-    <h1>Pilih Brand</h1>
+    <h1 style="color: #000000;">Pilih Character</h1>
 
     <div class="container">
 
         <div class="card">
             <a href="artikel1.html">
-                <img src="img/leica.png">
-                <p>Leica</p>
+                <img src="img/park jonggun.jpeg">
+                <center>
+                    <p style="font-weight: bold;">Park Jong Gun</p>
+                </center>
+                <center>
+                    <p style="font-size: 12px;">( Shiro Oni )</p>
+                </center>
             </a>
         </div>
 
         <div class="card">
             <a href="artikel2.html">
-                <img src="img/zeiss.png">
-                <p>Zeiss</p>
+                <img src="img/Lee Jihoon.jpeg">
+                <center>
+                    <p style="font-weight: bold;">Lee Jihoon</p>
+                </center>
+                <center>
+                    <p style="font-size: 12px;">( Legenda generasi 1 )</p>
+                </center>
             </a>
         </div>
 
         <div class="card">
             <a href="artikel3.html">
-                <img src="img/hasselblad.png">
-                <p>Hasselblad</p>
+                <img src="img/Kim Junggo .jpeg">
+                <center>
+                    <p style="font-weight: bold;">Kim Junggo</p>
+                </center>
+                <center>
+                    <p style="font-size: 12px;">( Weapon Master )</p>
+                </center>
             </a>
         </div>
 
         <div class="card">
             <a href="artikel4.html">
-                <img src="img/sony.png">
-                <p>Sony</p>
+                <img src="img/Kim Gitae.jpeg">
+                <center>
+                    <p style="font-weight: bold;">Kim Gitae</p>
+                </center>
+                <center>
+                    <p style="font-size: 12px;">( King Seoul )</p>
+                </center>
             </a>
         </div>
 
     </div>
-
-    <!-- Bootstrap JavaScript via CDN -->
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
 
 </body>
 
