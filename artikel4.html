@@ -17,12 +17,23 @@
             margin: auto;
             background: white;
             padding: 20px;
-            margin-top: 30px;
             border-radius: 10px;
         }
 
-        h1 {
-            text-align: center;
+        .content {
+            display: flex;
+            gap: 20px;
+            align-items: flex-start;
+        }
+
+        .content img {
+            width: 200px;
+            height: auto;
+            border-radius: 10px;
+        }
+
+        .text {
+            flex: 1;
         }
 
         .back {
@@ -34,6 +45,17 @@
             text-decoration: none;
             border-radius: 5px;
         }
+
+        @media (max-width: 600px) {
+            .content {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .content img {
+                width: 100%;
+            }
+        }
     </style>
 
 </head>
@@ -43,26 +65,31 @@
     <div class="container">
 
         <h1>Kim Gitae</h1>
-        <center><img src="img/Kim Gitae.jpeg" class="mx-auto d-block" width="150" height="200"></center>
+        <div class="content">
+            <img src="img/Kim Gitae.jpeg" alt="Kim Gitae">
 
-        <p>
-            Kim Gitae (sering juga ditulis sebagai Kitae Kim) adalah salah satu karakter antagonis utama dalam serial
-            manhwa populer berjudul Lookism.
-        </p>
+            <div class="text">
+                <p>
+                    Kim Gitae (sering juga ditulis sebagai Kitae Kim) adalah salah satu karakter antagonis utama dalam
+                    serial
+                    manhwa populer berjudul Lookism.
+                </p>
 
-        <p>
-            Dia dikenal sebagai sosok yang sangat kuat dan kejam, memegang gelar
-            sebagai mantan Raja Seoul selama Generasi ke-1. ia adalah putra sulung dari legenda Generasi ke-0, Kim
-            Gabryong, dan merupakan saudara tiri dari Kim Gimyung. dijuluki sebagai "Pembunuh Raja" dan sering dikaitkan
-            dengan kematian ayahnya sendiri, bekerja sama dengan Lee Jihoon. Berbeda dengan ayahnya yang bertarung demi
-            keadilan, Gitae bertarung dengan kebrutalan murni dan teknik yang sangat efisien untuk menghancurkan
-            lawannya.
-        </p>
-
-        <a href="index.html" class="back">⬅ Kembali</a>
-
+                <p>
+                    Dia dikenal sebagai sosok yang sangat kuat dan kejam, memegang gelar
+                    sebagai mantan Raja Seoul selama Generasi ke-1. ia adalah putra sulung dari legenda Generasi ke-0,
+                    Kim
+                    Gabryong, dan merupakan saudara tiri dari Kim Gimyung. dijuluki sebagai "Pembunuh Raja" dan sering
+                    dikaitkan
+                    dengan kematian ayahnya sendiri, bekerja sama dengan Lee Jihoon. Berbeda dengan ayahnya yang
+                    bertarung demi
+                    keadilan, Gitae bertarung dengan kebrutalan murni dan teknik yang sangat efisien untuk menghancurkan
+                    lawannya.
+                </p>
+            </div>
+        </div>
+        <center><a href="index.html" class="back">Kembali</a></center>
     </div>
-
 </body>
 
 </html>

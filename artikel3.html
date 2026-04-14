@@ -17,12 +17,23 @@
             margin: auto;
             background: white;
             padding: 20px;
-            margin-top: 30px;
             border-radius: 10px;
         }
 
-        h1 {
-            text-align: center;
+        .content {
+            display: flex;
+            gap: 20px;
+            align-items: flex-start;
+        }
+
+        .content img {
+            width: 200px;
+            height: auto;
+            border-radius: 10px;
+        }
+
+        .text {
+            flex: 1;
         }
 
         .back {
@@ -34,6 +45,17 @@
             text-decoration: none;
             border-radius: 5px;
         }
+
+        @media (max-width: 600px) {
+            .content {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .content img {
+                width: 100%;
+            }
+        }
     </style>
 
 </head>
@@ -43,32 +65,38 @@
     <div class="container">
 
         <h1>Kim Junggo</h1>
-        <center><img src="img/Kim Junggo .jpeg" class="mx-auto d-block" width="150" height="200"></center>
+        <div class="content">
+            <img src="img/Kim Junggo .jpeg" alt="Kim Junggo">
 
-        <p>
-            Kim Junggo merupakan seorang ahli petarung dalam teknik senjata.
-        </p>
+            <div class="text">
+                <p>
+                    Kim Junggo adalah seorang petarung yang sangat berbakat dalam menggunakan berbagai jenis senjata.
+                </p>
 
-        <p>
-            Dia sering kali mengekspresikan ketidak seriusan dan candaan diawal pertarungan.
-            Meskipun scane pertarungannya jarang di perlihatkan dia tidak bisa dianggap remeh, karena mengingat dia
-            punya pijakan yang sama dengan Jonggun.
-        </p>
+                <p>
+                    Dia sering kali menunjukkan sikap santai dan suka bercanda di awal pertarungan, tetapi jangan salah,
+                    meskipun adegan pertarungannya jarang ditampilkan, dia tidak boleh dianggap remeh karena dia
+                    memiliki
+                    kemampuan yang setara dengan Jonggun.
+                </p>
 
-        <p>
-            Ia adalah salah satu dari "Dua Jenius" yang bekerja di bawah Charles Choi (HNH Group) dan sering dipasangkan
-            dengan rekannya, Jong Gun.
-            Mereka berdua dikenal sebagai sosok yang melatih banyak petarung kuat dan mengelola departemen penagihan
-            utang.
-        </p>
+                <p>
+                    Kim Junggo adalah salah satu dari "Dua Jenius" yang bekerja di bawah Charles Choi (HNH Group) dan
+                    sering
+                    dipasangkan dengan rekannya, Jong Gun. Mereka berdua dikenal sebagai sosok yang melatih banyak
+                    petarung
+                    kuat dan mengelola departemen penagihan utang.
+                </p>
 
-        <p>
-            Kim Junggo bisa mengubah benda apa pun di sekitarnya seperti sumpit, kacamata, hingga kepingan kayu menjadi
-            senjata yang mematikan.
-            Namun, kekuatannya mencapai puncak saat ia menggunakan pedang.
-        </p>
-
-        <a href="index.html" class="back">⬅ Kembali</a>
+                <p>
+                    Kim Junggo memiliki kemampuan untuk mengubah benda apa pun di sekitarnya, seperti sumpit, kacamata,
+                    hingga
+                    kepingan kayu, menjadi senjata yang mematikan. Namun, kekuatannya mencapai puncak saat ia
+                    menggunakan pedang.
+                </p>
+            </div>
+        </div>
+        <center><a href="index.html" class="back">Kembali</a></center>
 
     </div>
 

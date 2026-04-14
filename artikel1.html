@@ -17,12 +17,23 @@
             margin: auto;
             background: white;
             padding: 20px;
-            margin-top: 30px;
             border-radius: 10px;
         }
 
-        h1 {
-            text-align: center;
+        .content {
+            display: flex;
+            gap: 20px;
+            align-items: flex-start;
+        }
+
+        .content img {
+            width: 200px;
+            height: auto;
+            border-radius: 10px;
+        }
+
+        .text {
+            flex: 1;
         }
 
         .back {
@@ -34,6 +45,17 @@
             text-decoration: none;
             border-radius: 5px;
         }
+
+        @media (max-width: 600px) {
+            .content {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .content img {
+                width: 100%;
+            }
+        }
     </style>
 
 </head>
@@ -43,29 +65,37 @@
     <div class="container">
 
         <h1>Park Jong Gun</h1>
-        <center><img src="img/park jonggun.jpeg" class="mx-auto d-block" width="150" height="200"></center>
 
-        <p>
-            Park Jong Gun adalah salah satu karakter terkuat dalam Lookism.
-        </p>
+        <div class="content">
+            <img src="img/park jonggun.jpeg">
 
-        <p>
-            Ia dikenal sebagai sosok dingin, tenang, dan sangat berbahaya dalam pertarungan.
-            Jong Gun merupakan bagian dari “10 Genius” dan bekerja di bawah kekuatan besar yang mengatur dunia bawah
-            dalam cerita.
-            Hal yang membuatnya menarik adalah cara dia menikmati pertarungan.
-            Bagi Jonggun, bertarung bukan sekadar menang atau kalah, tetapi soal menemukan lawan yang benar-benar kuat.
-            Namun, salah satu yang paling ditakuti sekaligus dihormati adalah Park Jonggun.
-            Ia bukan hanya sekadar petarung biasa, tetapi simbol kekuatan, disiplin, dan misteri.
-        </p>
+            <div class="text">
+                <p>
+                    Park Jong Gun adalah salah satu karakter terkuat dalam Lookism.
+                </p>
 
-        <p>
-            Namun, salah satu yang paling ditakuti sekaligus dihormati adalah Park Jonggun.
-            Ia bukan hanya sekadar petarung biasa, tetapi simbol kekuatan, disiplin, dan misteri.
-        </p>
+                <p>
+                    Ia dikenal sebagai sosok dingin, tenang, dan sangat berbahaya dalam pertarungan.
+                    Jong Gun merupakan bagian dari “10 Genius” dan bekerja di bawah kekuatan besar yang mengatur dunia
+                    bawah
+                    dalam cerita.
+                    Hal yang membuatnya menarik adalah cara dia menikmati pertarungan.
+                    Bagi Jonggun, bertarung bukan sekadar menang atau kalah, tetapi soal menemukan lawan yang
+                    benar-benar kuat.
+                    Namun, salah satu yang paling ditakuti sekaligus dihormati adalah Park Jonggun.
+                    Ia bukan hanya sekadar petarung biasa, tetapi simbol kekuatan, disiplin, dan misteri.
+                </p>
+
+                <p>
+                    Namun, salah satu yang paling ditakuti sekaligus dihormati adalah Park Jonggun.
+                    Ia bukan hanya sekadar petarung biasa, tetapi simbol kekuatan, disiplin, dan misteri.
+                </p>
+
+            </div>
+        </div>
 
 
-        <a href="index.html" class="back">⬅ Kembali</a>
+        <center><a href="index.html" class="back">Kembali</a></center>
 
     </div>
 

@@ -17,12 +17,23 @@
             margin: auto;
             background: white;
             padding: 20px;
-            margin-top: 30px;
             border-radius: 10px;
         }
 
-        h1 {
-            text-align: center;
+        .content {
+            display: flex;
+            gap: 20px;
+            align-items: flex-start;
+        }
+
+        .content img {
+            width: 200px;
+            height: auto;
+            border-radius: 10px;
+        }
+
+        .text {
+            flex: 1;
         }
 
         .back {
@@ -34,6 +45,17 @@
             text-decoration: none;
             border-radius: 5px;
         }
+
+        @media (max-width: 600px) {
+            .content {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .content img {
+                width: 100%;
+            }
+        }
     </style>
 
 </head>
@@ -43,31 +65,37 @@
     <div class="container">
 
         <h1>Lee Jihoon</h1>
-        <center><img src="img/Lee Jihoon.jpeg" class="mx-auto d-block" width="150" height="200"></center>
 
-        <p>
-            Lee Jihoon di Lookism adalah nama asli dari karakter James Lee.
-        </p>
+        <div class="content">
+            <img src="img/Lee Jihoon.jpeg" alt="Lee Jihoon">
 
-        <p>
-            Ia dikenal sebagai "Legenda Generasi
-            Pertama" dan petarung terkuat yang tak terbantahkan dalam jagat Lookism.
-            James Lee adalah sosok misterius yang berhasil mengalahkan seluruh Raja Generasi Pertama sendirian, dan
-            merupakan idola terkenal (DG/Diego Kang) yang dekat dengan Charles Choi.
-        </p>
+            <div class="text">
+                <p>
+                    Lee Jihoon di Lookism adalah nama asli dari karakter James Lee.
+                </p>
 
-        <p>
-            Setelah pensiun dari dunia pertarungan, ia menjadi sosok DG (Diego Kang), kepala PTJ Entertainment, sebuah
-            agensi pelatihan idola.
-            Lee Jihoon berbeda dengan karakter lain seperti Park Jiho atau karakter pendukung di SMA Jae Won. Ia adalah
-            kunci untuk mengungkap misteri masa lalu di Lookism.
-        </p>
+                <p>
+                    Ia dikenal sebagai "Legenda Generasi
+                    Pertama" dan petarung terkuat yang tak terbantahkan dalam jagat Lookism.
+                    James Lee adalah sosok misterius yang berhasil mengalahkan seluruh Raja Generasi Pertama sendirian,
+                    dan
+                    merupakan idola terkenal (DG/Diego Kang) yang dekat dengan Charles Choi.
+                </p>
 
+                <p>
+                    Setelah pensiun dari dunia pertarungan, ia menjadi sosok DG (Diego Kang), kepala PTJ Entertainment,
+                    sebuah
+                    agensi pelatihan idola.
+                    Lee Jihoon berbeda dengan karakter lain seperti Park Jiho atau karakter pendukung di SMA Jae Won. Ia
+                    adalah
+                    kunci untuk mengungkap misteri masa lalu di Lookism.
+                </p>
 
-        <a href="index.html" class="back">⬅ Kembali</a>
+            </div>
+        </div>
+        <center><a href="index.html" class="back">Kembali</a></center>
 
     </div>
-
 </body>
 
 </html>
